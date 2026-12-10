@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "826822166020",
+    "project_id": "locationapp-pa",
+    "storage_bucket": "locationapp-pa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:826822166020:android:a6e22e754a014954eb9751",
+        "android_client_info": {
+          "package_name": "com.example.locationapp_pa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWc7Mmp87OP0rQyLR88onhWuUPNrGCqIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
